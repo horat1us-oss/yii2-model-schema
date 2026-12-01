@@ -6,3 +6,5 @@
 /README.md export-ignore
 /phpstan.neon export-ignore
 /composer.lock export-ignore
+/.php-cs-fixer.dist.php export-ignore
+/codecov.yml export-ignore

@@ -2,8 +2,9 @@
 
 [![Latest Stable Version](https://poser.pugx.org/horat1us/yii2-model-schema/version)](https://packagist.org/packages/horat1us/yii2-model-schema)
 [![Total Downloads](https://poser.pugx.org/horat1us/yii2-model-schema/downloads)](https://packagist.org/packages/horat1us/yii2-model-schema)
-[![CI](https://github.com/horat1us-oss/yii2-model-schema/actions/workflows/ci.yml/badge.svg)](https://github.com/horat1us-oss/yii2-model-schema/actions/workflows/ci.yml)
-[![codecov](https://codecov.io/gh/horat1us/yii2-model-schema/branch/master/graph/badge.svg)](https://codecov.io/gh/horat1us/yii2-model-schema)
+[![Test & Lint](https://github.com/horat1us-oss/yii2-model-schema/actions/workflows/php.yml/badge.svg?branch=master)](https://github.com/horat1us-oss/yii2-model-schema/actions/workflows/php.yml)
+[![codecov](https://codecov.io/gh/horat1us-oss/yii2-model-schema/branch/master/graph/badge.svg)](https://codecov.io/gh/horat1us-oss/yii2-model-schema)
+[![License](https://poser.pugx.org/horat1us/yii2-model-schema/license)](https://packagist.org/packages/horat1us/yii2-model-schema)
 
 Create JSON Schema from Yii2 Model using validation rules and other public methods.
 
