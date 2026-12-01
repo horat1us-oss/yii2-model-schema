@@ -207,7 +207,7 @@ class JsonSchemaTest extends TestCase
                 {
                     return [
                         [['str',], 'string', 'min' => 4,],
-                        [['str',], 'default', 'value' => 'Slavic',]
+                        [['str',], 'default', 'value' => 'Slavic',],
                     ];
                 }
 
@@ -278,11 +278,11 @@ class JsonSchemaTest extends TestCase
                     public function attributeValuesLabels(string $attribute): ?array
                     {
                         return [
-                                'atr' => [
-                                    1 => 'One',
-                                    2 => 'Two',
-                                ],
-                            ][$attribute] ?? null;
+                            'atr' => [
+                                1 => 'One',
+                                2 => 'Two',
+                            ],
+                        ][$attribute] ?? null;
                     }
                 },
                 new validators\RangeValidator([
@@ -306,7 +306,7 @@ class JsonSchemaTest extends TestCase
                 'pattern' => '/^\d+$/u',
             ]), [
                 'type' => 'string',
-                'pattern' => '^\d+$'
+                'pattern' => '^\d+$',
             ]],
             [$model, new validators\DateValidator([
                 'type' => validators\DateValidator::TYPE_DATE,
@@ -360,9 +360,7 @@ class JsonSchemaTest extends TestCase
                 'format' => 'email',
             ]],
             [$model, new class extends validators\Validator {
-                public function validateAttribute($model, $attribute): void
-                {
-                }
+                public function validateAttribute($model, $attribute): void {}
             }, []],
             [$model, new class extends validators\Validator implements Validation\JsonSchema {
                 public function getJsonSchema(): array
@@ -478,7 +476,7 @@ class JsonSchemaTest extends TestCase
     public function testValidator(base\Model $model, validators\Validator $validator, array $expected): void
     {
         $schema = new JsonSchema($model);
-        $attributes = (array)$validator->attributes;
+        $attributes = (array) $validator->attributes;
         $name = array_shift($attributes);
         $actual = $schema->validator($validator, is_string($name) ? $name : null);
         $this->assertEquals($expected, $actual);
@@ -501,7 +499,7 @@ class JsonSchemaTest extends TestCase
     {
         $this->assertEquals(
             $expected,
-            JsonSchema::pattern($phpRegExp)
+            JsonSchema::pattern($phpRegExp),
         );
     }
 }

@@ -4,12 +4,12 @@ declare(strict_types=1);
 
 namespace Horat1us\Yii\Tests\Model;
 
-use PHPUnit\Framework\Attributes\CoversClass;
+use PHPUnit\Framework\Attributes\CoversTrait;
 use PHPUnit\Framework\Attributes\DataProvider;
 use PHPUnit\Framework\TestCase;
 use Horat1us\Yii\Model;
 
-#[CoversClass(Model\AttributesExamplesTrait::class)]
+#[CoversTrait(Model\AttributesExamplesTrait::class)]
 class AttributesExamplesTraitTest extends TestCase
 {
     public Model\AttributesExamples $model;
@@ -46,7 +46,7 @@ class AttributesExamplesTraitTest extends TestCase
     {
         $this->assertEquals(
             $this->model->getAttributeExamples($attribute),
-            $expected
+            $expected,
         );
     }
 
@@ -65,7 +65,7 @@ class AttributesExamplesTraitTest extends TestCase
     {
         $this->assertEquals(
             $this->model->getAttributeExample($attribute),
-            $expected
+            $expected,
         );
     }
 }

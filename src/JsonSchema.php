@@ -45,7 +45,7 @@ class JsonSchema implements \JsonSerializable
                 $property['description'] = $hints[$attribute];
             }
             foreach ($validators as $validator) {
-                if (!in_array($attribute, (array)$validator->attributes)) {
+                if (!in_array($attribute, (array) $validator->attributes)) {
                     continue;
                 }
                 if ($validator instanceof validators\RequiredValidator) {
@@ -103,7 +103,7 @@ class JsonSchema implements \JsonSerializable
             return [];
         }
         if ($validator instanceof validators\StringValidator) {
-            $length = (array)$validator->length;
+            $length = (array) $validator->length;
             $max = $length[1] ?? $validator->max;
             return array_filter([
                 'type' => 'string',
@@ -129,7 +129,7 @@ class JsonSchema implements \JsonSerializable
             return $this->each($validator, $name);
         } elseif ($validator instanceof validators\NumberValidator) {
             $schema = [
-                'type' => $validator->integerOnly ? 'integer' : 'number'
+                'type' => $validator->integerOnly ? 'integer' : 'number',
             ];
             if (!is_null($validator->min)) {
                 $schema['minimum'] = $validator->min;
@@ -197,7 +197,7 @@ class JsonSchema implements \JsonSerializable
                 fn($result, $value) => $result
                     && (is_string($value) || is_int($value))
                     && array_key_exists($value, $labels),
-                true
+                true,
             )
         ) {
             return [
@@ -209,7 +209,7 @@ class JsonSchema implements \JsonSerializable
                 /** @var string|int $value */
                 return ['const' => $value, 'title' => $labels[$value]];
             },
-            $values
+            $values,
         );
         return compact('oneOf');
     }
