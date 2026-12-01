@@ -46,7 +46,7 @@ class AttributesExamplesTraitTest extends TestCase
     {
         $this->assertEquals(
             $this->model->getAttributeExamples($attribute),
-            $expected
+            $expected,
         );
     }
 
@@ -65,7 +65,7 @@ class AttributesExamplesTraitTest extends TestCase
     {
         $this->assertEquals(
             $this->model->getAttributeExample($attribute),
-            $expected
+            $expected,
         );
     }
 }

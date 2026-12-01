@@ -9,9 +9,7 @@ use yii\validators;
 
 class InnValidator extends validators\Validator implements Validation\JsonSchema
 {
-    public function validateAttribute($model, $attribute): void
-    {
-    }
+    public function validateAttribute($model, $attribute): void {}
 
     public function getJsonSchema(): array
     {
