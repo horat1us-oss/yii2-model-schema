@@ -2,7 +2,7 @@
 
 [![Latest Stable Version](https://poser.pugx.org/horat1us/yii2-model-schema/version)](https://packagist.org/packages/horat1us/yii2-model-schema)
 [![Total Downloads](https://poser.pugx.org/horat1us/yii2-model-schema/downloads)](https://packagist.org/packages/horat1us/yii2-model-schema)
-[![CI](https://github.com/Horat1us/yii2-model-schema/actions/workflows/ci.yml/badge.svg)](https://github.com/Horat1us/yii2-model-schema/actions/workflows/ci.yml)
+[![CI](https://github.com/horat1us-oss/yii2-model-schema/actions/workflows/ci.yml/badge.svg)](https://github.com/horat1us-oss/yii2-model-schema/actions/workflows/ci.yml)
 [![codecov](https://codecov.io/gh/horat1us/yii2-model-schema/branch/master/graph/badge.svg)](https://codecov.io/gh/horat1us/yii2-model-schema)
 
 Create JSON Schema from Yii2 Model using validation rules and other public methods.
@@ -24,7 +24,7 @@ Will be used to generate property
 [*examples*](https://json-schema.org/understanding-json-schema/reference/generic.html?highlight=examples)  
 
 *See [AttributesExamplesTrait](./src/Model/AttributesExamplesTrait.php) for implementation*
-*Since [1.1.0](https://github.com/Horat1us/yii2-model-schema/tree/1.0.3)*
+*Since [1.1.0](https://github.com/horat1us-oss/yii2-model-schema/tree/1.0.3)*
 
 ```php
 <?php declare(strict_types=1);
