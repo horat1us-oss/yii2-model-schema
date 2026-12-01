@@ -7,5 +7,3 @@ parameters:
 		- identifier: missingType.iterableValue
 		  paths:
 		  	- tests
-		- identifier: function.alreadyNarrowedType
-		- identifier: function.impossibleType
