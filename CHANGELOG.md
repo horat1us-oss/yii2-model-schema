@@ -43,5 +43,5 @@ If you rely on conditionally-required attributes always appearing in `required`,
 populate the model with the appropriate state before constructing `JsonSchema`,
 or remove the `when` callback from the rule.
 
-[Unreleased]: https://github.com/Horat1us/yii2-model-schema/compare/2.0.0...HEAD
-[2.0.0]: https://github.com/Horat1us/yii2-model-schema/releases/tag/2.0.0
+[Unreleased]: https://github.com/horat1us-oss/yii2-model-schema/compare/2.0.0...HEAD
+[2.0.0]: https://github.com/horat1us-oss/yii2-model-schema/releases/tag/2.0.0
